@@ -2,10 +2,11 @@
 
 Synths and drum machines for Logic Pro (Audio Unit) and Ableton Live (VST3), on macOS 11 or later. One app installs the ones you pick and keeps them up to date.
 
-- **Download: https://adversarial-machines.github.io/plugins/**
 - **Play in your browser: https://adversarial-machines.github.io/plugins/play/**
+- **The Mac app is coming soon: https://adversarial-machines.github.io/plugins/**
+- **How to use each one: https://adversarial-machines.github.io/plugins/guide/**
 
-## Start
+## Install
 
 1. Open the download, drag Adversarial Machines onto Applications, and open it from there.
 2. If your Mac blocks it, click Done, open System Settings, Privacy & Security, scroll down to Security and click Open Anyway. Only do this if you trust where you got it.
@@ -16,13 +17,13 @@ Open the app now and then. When a plugin or the app itself has an update, a butt
 
 ## Use any of them
 
-- **Hear something first.** Put the plugin on a software instrument track and press play in your DAW. It starts with its own loop, in time with your track. The arrows beside the sound's name go through the sounds, and a click on the name opens the whole list.
-- **Play it yourself.** Click Sequencer, beside Play, to switch the built-in loop off. The plugin is then silent until notes reach it: from your keyboard, a MIDI region, or another sequencer sending MIDI to that track. Any MIDI channel works, and softer notes sound softer.
-- **Keep it dry.** Click Effects, beside Sequencer, to hear the plain sound without echoes and reverb. Click again to bring them back. Nothing you set is lost.
-- **Shape the whole sound.** Each plugin has one plain filter over everything. Choose Off, Low pass, Band pass, High pass or Reject, then turn Cutoff and Resonance. Low pass darkens the sound, High pass thins it out, Band pass keeps a slice of it, and Reject cuts a gap in it.
+- **Hear something first.** In your browser, press Play. In your DAW, put the plugin on a software instrument track and press play there; its own loop starts, in time with your track. The arrows beside the sound's name go through the sounds, and a click on the name opens the whole list.
+- **Play it yourself.** Click Sequencer, near the Play button, to switch the built-in loop off. In your DAW it is then silent until notes reach it: from your keyboard, a MIDI region, or another sequencer sending MIDI to that track. Any MIDI channel works, and softer notes sound softer.
+- **Keep it dry.** Click Effects, beside Play, to hear the plain sound without echoes and reverb. Click again to bring them back. Nothing you set is lost.
+- **Shape the whole sound.** The filter row near the top works on everything you hear. Choose Off, Low pass, Band pass, High pass or Reject, then turn Cutoff and Resonance. Low pass darkens the sound, High pass thins it out, Band pass keeps a slice of it, and Reject cuts a gap in it.
 - **Lock the sequencer.** Click Lock, between Sequencer and Effects, to keep the sequencer exactly as it is, on or off, with its notes. Then go through other sounds or roll the dice, and your sequence keeps playing. Click it again to open it.
 - **Roll the dice.** The solid dice at the top makes a new sound. The dashed one with a wave keeps the sound you have and changes it a little. The small dice on a section changes only that section. Undo brings back what you had.
-- **Compare and save.** A and B hold two versions of a sound, so you can switch between them. Save keeps your own sound; it shows up under Yours in the list, in every project. Your DAW also saves the plugin with the song.
+- **Compare and save.** A and B hold two versions of a sound, so you can switch between them. Save keeps your own sound; it shows up under Yours in the list, in every project. Your DAW also saves the plugin with the song. The browser versions keep your sounds in that browser only.
 - **Knobs.** Drag up or down. Double-click puts a knob back. Click a knob and type a number to set it exactly. Dimmed controls have nothing to work on right now; point at one and it says what it needs.
 
 ## Sire

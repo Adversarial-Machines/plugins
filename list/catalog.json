@@ -2,14 +2,14 @@
  "format": 1,
  "app": {
   "version": "1.1",
-  "file": "list/Adversarial-Machines-1.1.dmg",
+  "file": "",
   "page": "https://adversarial-machines.github.io/plugins/"
  },
  "tools": [
   {
    "id": "sire",
    "name": "Sire",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "about": "Techno kick, drum and bass synth",
    "notes": "",
    "back": "#0f0d19",
@@ -19,12 +19,12 @@
    "what": "A synth for techno kicks, drums and basslines. Kick, Drum and Bass each have their own models, with a sequencer and a long slider that takes any sound from Plain to Wild.",
    "based": "The ideas behind Eurorack drum modules such as the Ohm Force BOHM, Noise Engineering Basimilus Iteritas Alter, Jomox ModBase 09 and Hexinverter Mutant Bassdrum. All of its code is new, not a copy of any of them.",
    "use": "Punchy or rumbling kicks, metallic percussion, and warped low basslines for deep, hypnotic or hard techno.",
-   "explainer": 1713
+   "explainer": 1775
   },
   {
    "id": "mother",
    "name": "Mother",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "about": "909 and 808 drum machine",
    "notes": "",
    "back": "#c9c9c7",
@@ -34,12 +34,12 @@
    "what": "A drum machine built around the kick, with a 909 and an 808 as two separate machines. Every sound is synthesized, and you can add one sample of your own to each drum.",
    "based": "The Roland TR-909 and TR-808. The kicks can be tuned to the key of your track by the note where they hit hardest, and their pitch curve can be drawn by hand.",
    "use": "House and techno drums that sit under a bassline without a fight. Start with the kick, then roll the dice on each drum for a new sound or a new groove.",
-   "explainer": 1649
+   "explainer": 1721
   },
   {
    "id": "rpbm",
    "name": "RPBM",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "about": "Physical modeling synth, melodic to dissonant",
    "notes": "",
    "back": "#d3dbf0",
@@ -49,12 +49,12 @@
    "what": "A synth that sounds like things being plucked, struck and bowed, then breaks them into grains. It writes its own patterns, or follows the notes you hold.",
    "based": "The open-source code of four Mutable Instruments modules by Emilie Gillet: Plaits, Rings, Beads and Marbles. It is not a Mutable Instruments product.",
    "use": "Arpeggios, bells, plucked leads, soft pads and basses on the Melodic side. Clanging metal, drones and broken riffs on the Dissonant side.",
-   "explainer": 1503
+   "explainer": 1572
   },
   {
    "id": "treebeard",
    "name": "TreeBeard",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "about": "Two comb filters that mutate inside their own loops",
    "notes": "",
    "back": "#0c0c0e",
@@ -64,12 +64,12 @@
    "what": "Two tuned comb filters, one low and one high, struck like metal or wood. Each pass through a comb damages the sound a little more, so notes twist while they ring.",
    "based": "The way the Isobar Serratus module is described in its manual. The code is new and has not been compared with a real one.",
    "use": "Dark, heavy basses, gongs, metallic hits and drones. One slider goes from in tune to no key at all, so it can carry a melody or pure tension.",
-   "explainer": 1308
+   "explainer": 1359
   },
   {
    "id": "sycophant",
    "name": "Sycophant",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "about": "Melodic frequency shifting synth",
    "notes": "",
    "back": "#e6e8ef",
@@ -79,12 +79,12 @@
    "what": "A synth that plays melodies by shifting frequencies instead of pitch, which gives hollow, torn and glassy tones. Short flurries of notes scatter around your line.",
    "based": "The signal path in the manual of the Joranalogue x Hainbach Collide 4 module. The code is new. The scales, chords and melodies were added here, as the module has none.",
    "use": "Strange but tuneful leads, warm bass and answering phrases, nervous percussion, and lines that slide from clean to broken.",
-   "explainer": 1388
+   "explainer": 1440
   },
   {
    "id": "warpchord",
    "name": "WarpChord",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "about": "Dub techno chord machine",
    "notes": "",
    "back": "#0c1b1e",
@@ -94,12 +94,12 @@
    "what": "A chord machine for dub techno, with everything the style needs in one window: chords, moving filters, a second delay and a tape echo.",
    "based": "Classic studio gear: the chorus of the Roland Juno, the ensemble of string machines like the Solina, the Roland RE-201 tape echo and the Lexicon Prime Time delay. All of the code is new.",
    "use": "Deep minor chords that drift and echo for minutes. It can write the chord sequence in your key, and you can drag it out as MIDI.",
-   "explainer": 1437
+   "explainer": 1487
   },
   {
    "id": "stew",
    "name": "STEW",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "about": "Granular drone, texture and pad instrument",
    "notes": "",
    "back": "#a3abae",
