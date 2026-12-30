@@ -1,0 +1,1 @@
+let h;onmessage=e=>{const d=e.data;if(d.bytes){h=new StrataHost(d.bytes,48e3,d.models);postMessage({ready:1});return}const outs=d.jobs.map(j=>h.render(j.patch,j.sec,j.bpm,j.hold,j.note,j.stereo));postMessage({id:d.id,outs:outs},outs.map(o=>o.buffer))};
