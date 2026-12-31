@@ -3,7 +3,7 @@
 Synths and drum machines for Logic Pro (Audio Unit) and Ableton Live (VST3), on macOS 11 or later. One app installs the ones you pick and keeps them up to date.
 
 - **Play in your browser: https://adversarial-machines.github.io/plugins/play/**
-- **The Mac app is coming soon: https://adversarial-machines.github.io/plugins/**
+- **Download: https://adversarial-machines.github.io/plugins/**
 - **How to use each one: https://adversarial-machines.github.io/plugins/guide/**
 
 ## Install
@@ -144,3 +144,15 @@ A synth for dark bass music: heavy subs, slow wobbles, warped noises in the back
 6. Drag in the picture: right opens the filter, up adds wobble. The piece of steel swells with the lows, and every hit knocks slabs of it sideways.
 
 **Good for:** Early dubstep, future garage, jungle and dark ambient. Deep wobbling basslines, stabs that echo away, and flurries and cracks behind a beat. [Play CHAV in your browser](https://adversarial-machines.github.io/plugins/play/chav/)
+
+## Sample Capture
+
+Press a shortcut and it records whatever your Mac is playing. Press again and it is a WAV in a folder, ready to drop into a track. It sits in the menu bar and needs no extra driver. Needs macOS 14.2 or later. It is a download of its own: https://adversarial-machines.github.io/plugins/#sample-capture
+
+1. Open the download, drag Sample Capture onto Applications, and open it from there. It has no window: look for the small circle in the menu bar.
+2. Click Allow when your Mac asks about recording system audio. It asks once.
+3. Press Control, Option, Command and R to start, and again to stop. The circle is red and counts the time while it records.
+4. Find your recordings in Music, in the Sample Capture folder. They are 24-bit stereo WAVs.
+5. Click the circle to change the folder or the shortcut, show the latest recording, or open it at login.
+
+If something plays on outputs 1 and 2, a session that only uses outputs 3 and 4 is not recorded. Some apps that play protected films or music can’t be recorded.
