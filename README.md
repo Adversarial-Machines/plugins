@@ -129,3 +129,18 @@ An instrument for drones, textures and pads. It touches, bows or blows on virtua
 6. It grows slowly by nature, so give a new note a few seconds. The pitch only changes when you change the note.
 
 **Good for:** Low rumbling beds, air and shimmer over a breakdown, and slow pads with a physical feel. The long slider goes from Deep to High, and nothing in it bends the pitch. [Play STEW in your browser](https://adversarial-machines.github.io/plugins/play/stew/)
+
+## CHAV
+
+A synth for dark bass music: heavy subs, slow wobbles, warped noises in the background and dub pads soaked in echo. Eight big knobs shape the sound, and five faders bend any sound further.
+
+![CHAV, explained](explainers/chav.jpg)
+
+1. Start with the eight big knobs. Pressure is the sub, Wobble moves the filter in time, and Distance sets the sound back in echo and room.
+2. The five faders below them work on every sound and stay where you put them while you try others. Atonal pulls the notes off their pitch, and Distortion turned down to None takes the grit away. Double-click a fader to put it back.
+3. Pick a sound from Warp FX and send it single notes. Each one sets off a flurry, a ripple or a crack behind your track.
+4. Dust, beside Effects, is the crackle and hiss. Click it to switch it off for every sound.
+5. Wobble rate per step, under the notes, gives each step its own wobble speed.
+6. Drag in the picture: right opens the filter, up adds wobble. The three steel rotors are the lows, the mids and the highs.
+
+**Good for:** Early dubstep, future garage, jungle and dark ambient. Deep wobbling basslines, stabs that echo away, and flurries and cracks behind a beat. [Play CHAV in your browser](https://adversarial-machines.github.io/plugins/play/chav/)

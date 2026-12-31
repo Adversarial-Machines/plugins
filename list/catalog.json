@@ -110,6 +110,21 @@
    "based": "The open-source code of five Mutable Instruments modules by Emilie Gillet: Elements, Clouds, Rings, Tides and Streams. It is not a Mutable Instruments product.",
    "use": "Low rumbling beds, air and shimmer over a breakdown, and slow pads with a physical feel. The long slider goes from Deep to High, and nothing in it bends the pitch.",
    "explainer": 1440
+  },
+  {
+   "id": "chav",
+   "name": "CHAV",
+   "version": "0.5.0",
+   "about": "Dark bass, pad and dub synthesizer",
+   "notes": "",
+   "back": "#25292b",
+   "ink": "#dfe3e2",
+   "accent": "#d6b47c",
+   "picture": "chav.jpg",
+   "what": "A synth for dark bass music: heavy subs, slow wobbles, warped noises in the background and dub pads soaked in echo. Eight big knobs shape the sound, and five faders bend any sound further.",
+   "based": "Ideas from classic studio tools: grain and wavetable synths like Malstr\u00f6m and Massive, the double filter of Belgrad, the drive of the Sherman Filterbank, early Akai samplers, and the tape echoes used in dub. All of the code is new, and it is not a product of any of those makers.",
+   "use": "Early dubstep, future garage, jungle and dark ambient. Deep wobbling basslines, stabs that echo away, and flurries and cracks behind a beat.",
+   "explainer": 1487
   }
  ]
 }
