@@ -65,7 +65,7 @@ A synth that sounds like things being plucked, struck and bowed, then breaks the
 1. Choose Melodic or Dissonant at the top left, then a sound.
 2. For sounds that play by themselves, look under Harmonic Sequences in the sound list. Turn sequencer on, over the notes, starts any sound that is quiet. Hold a key to move the sequence to that note.
 3. Source is what gets struck and Resonator is what it is made of. Grains breaks the sound into pieces, and Random moves it around.
-4. Under Motif, drag the dots to change the pattern. Steps and Harmony hold more rows.
+4. Under Motif, drag the dots to change the pattern. Turn up Variation and some notes change each time it comes round. Under Steps, Random does the same for the sound.
 5. Keys plays exactly your notes, Arp runs through them, and Evolve makes up a line around them.
 6. Move Plain to Wild for how far the sound strays.
 
