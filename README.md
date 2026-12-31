@@ -28,18 +28,18 @@ Open the app now and then. When a plugin or the app itself has an update, a butt
 
 ## Sire
 
-A synth for techno kicks, drums and basslines. Kick, Drum and Bass each have their own models, with a sequencer and a long slider that takes any sound from Plain to Wild.
+A synth for techno kicks, drums and basslines. Kicks stay solid and usable, while drums and basses go from short and tight to long, ringing and wild.
 
 ![Sire, explained](explainers/sire.jpg)
 
 1. Pick Kick, Drum or Bass at the top left, then one of the models under the picture.
-2. Drag the dots in the picture: they set how fast the pitch falls and how long the hit lasts.
-3. Move Plain to Wild to push the sound. In the middle it is as the knobs are set.
-4. Rumble adds the low tail behind a kick. Start with Level, then choose its Source.
-5. The step rows at the bottom are the pattern. Click steps in Hits, and use rows A, B and C to move a knob on each step.
+2. On drums and basses, move Tight to Ring out. On the left each hit is short. On the right it keeps sounding, and new hits add to it.
+3. Feral tears the sound up, React makes hard hits and busy bars change it more, and Evolve lets the tone wander while it rings.
+4. Move Plain to Wild to push the whole sound. In the middle it is as the knobs are set.
+5. The step rows at the bottom are the pattern. Click steps in Hits, and use rows A, B and C to move a knob on each step. Try a row on Ring, so some hits stay short and others ring.
 6. From your own notes, kicks keep their tuning and basses follow the note you play. It plays one note at a time.
 
-**Good for:** Punchy or rumbling kicks, metallic percussion, and warped low basslines for deep, hypnotic or hard techno. [Play Sire in your browser](https://adversarial-machines.github.io/plugins/play/sire/)
+**Good for:** Punchy or rumbling kicks, metallic percussion that changes as it rings, and long, growling basslines for deep, hypnotic or hard techno. [Play Sire in your browser](https://adversarial-machines.github.io/plugins/play/sire/)
 
 ## Mother
 
@@ -101,18 +101,18 @@ A synth that plays melodies by shifting frequencies instead of pitch, which give
 
 ## WarpChord
 
-A chord machine for dub techno, with everything the style needs in one window: chords, moving filters, a second delay and a tape echo.
+A chord machine for dub techno, with everything the style needs in one window: a row of chords, two filters that open and close in time, a second delay and a tape echo.
 
 ![WarpChord, explained](explainers/warpchord.jpg)
 
-1. Pick a Mood of the chords, and it writes a chord sequence in your Key. Change any chord in its menu, or hold one note over it.
-2. Chord at the top changes every chord in the loop to one type.
-3. Drag the three dots in the picture: High-pass thins the chord, Low-pass darkens it, Reject cuts a gap in the middle.
-4. Throw to echo sends the chord you hear into the tape echo while the loop steps back for a bar.
-5. Head 1, 2 and 3 in Tape echo are three echoes with their own rhythm. Second delay and Doubling make it wider.
-6. The small buttons F, G, A♭ and so on play a chord by hand. From your own notes it plays exactly the notes you send.
+1. Press a step in the row to add a chord, and pick which one right there. Drag its edge to hold it longer. Mood writes a whole new row in your Key.
+2. Mutate moves two filters, one in each ear. Every chord opens them, and the movement repeats like an echo. Turn up Open to hear it, and Gate to make a held chord pulse.
+3. Turn up Slow hits and some chords swell in slowly while the others stay sharp. The picture shows which ones, and the dice picks others.
+4. Drag the three dots in the picture: High-pass thins the chord, Low-pass darkens it, Reject cuts a gap in the middle.
+5. Throw to echo sends the chord you hear into the tape echo while the loop steps back for a bar.
+6. The small buttons F, G, A♭ and so on play a chord by hand. Switch the Sequencer off to play it from your own track.
 
-**Good for:** Deep minor chords that drift and echo for minutes. It can write the chord sequence in your key, and you can drag it out as MIDI. [Play WarpChord in your browser](https://adversarial-machines.github.io/plugins/play/warpchord/)
+**Good for:** Deep minor chords that drift, pulse and echo for minutes. It can write the chords in your key, and you can drag them out as MIDI. [Play WarpChord in your browser](https://adversarial-machines.github.io/plugins/play/warpchord/)
 
 ## STEW
 

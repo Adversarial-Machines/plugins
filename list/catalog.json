@@ -9,16 +9,16 @@
   {
    "id": "sire",
    "name": "Sire",
-   "version": "0.5.0",
+   "version": "0.6.0",
    "about": "Techno kick, drum and bass synth",
    "notes": "",
    "back": "#0f0d19",
    "ink": "#f5f2fc",
    "accent": "#c08bff",
    "picture": "sire.jpg",
-   "what": "A synth for techno kicks, drums and basslines. Kick, Drum and Bass each have their own models, with a sequencer and a long slider that takes any sound from Plain to Wild.",
+   "what": "A synth for techno kicks, drums and basslines. Kicks stay solid and usable, while drums and basses go from short and tight to long, ringing and wild.",
    "based": "The ideas behind Eurorack drum modules such as the Ohm Force BOHM, Noise Engineering Basimilus Iteritas Alter, Jomox ModBase 09 and Hexinverter Mutant Bassdrum. All of its code is new, not a copy of any of them.",
-   "use": "Punchy or rumbling kicks, metallic percussion, and warped low basslines for deep, hypnotic or hard techno.",
+   "use": "Punchy or rumbling kicks, metallic percussion that changes as it rings, and long, growling basslines for deep, hypnotic or hard techno.",
    "explainer": 1775
   },
   {
@@ -84,17 +84,17 @@
   {
    "id": "warpchord",
    "name": "WarpChord",
-   "version": "0.5.0",
+   "version": "0.6.0",
    "about": "Dub techno chord machine",
    "notes": "",
    "back": "#0c1b1e",
    "ink": "#e6f1ee",
    "accent": "#ffc7a1",
    "picture": "warpchord.jpg",
-   "what": "A chord machine for dub techno, with everything the style needs in one window: chords, moving filters, a second delay and a tape echo.",
-   "based": "Classic studio gear: the chorus of the Roland Juno, the ensemble of string machines like the Solina, the Roland RE-201 tape echo and the Lexicon Prime Time delay. All of the code is new.",
-   "use": "Deep minor chords that drift and echo for minutes. It can write the chord sequence in your key, and you can drag it out as MIDI.",
-   "explainer": 1487
+   "what": "A chord machine for dub techno, with everything the style needs in one window: a row of chords, two filters that open and close in time, a second delay and a tape echo.",
+   "based": "Classic studio gear: a pair of filters that open with every hit, as in the Mutronics Mutator, the chorus of the Roland Juno, the ensemble of string machines like the Solina, and the Roland RE-201 tape echo. All of the code is new.",
+   "use": "Deep minor chords that drift, pulse and echo for minutes. It can write the chords in your key, and you can drag them out as MIDI.",
+   "explainer": 1532
   },
   {
    "id": "stew",
