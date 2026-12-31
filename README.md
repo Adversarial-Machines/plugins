@@ -141,6 +141,6 @@ A synth for dark bass music: heavy subs, slow wobbles, warped noises in the back
 3. Pick a sound from Warp FX and send it single notes. Each one sets off a flurry, a ripple or a crack behind your track.
 4. Dust, beside Effects, is the crackle and hiss. Click it to switch it off for every sound.
 5. Wobble rate per step, under the notes, gives each step its own wobble speed.
-6. Drag in the picture: right opens the filter, up adds wobble. The three steel rotors are the lows, the mids and the highs.
+6. Drag in the picture: right opens the filter, up adds wobble. The steel fractal swells with the lows, frays with the highs and tears apart on every hit.
 
 **Good for:** Early dubstep, future garage, jungle and dark ambient. Deep wobbling basslines, stabs that echo away, and flurries and cracks behind a beat. [Play CHAV in your browser](https://adversarial-machines.github.io/plugins/play/chav/)
