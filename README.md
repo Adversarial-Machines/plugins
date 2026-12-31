@@ -147,9 +147,9 @@ A synth for dark bass music: heavy subs, slow wobbles, warped noises in the back
 
 ## Sample Capture
 
-Press a shortcut and it records whatever your Mac is playing. Press again and it is a WAV in a folder, ready to drop into a track. It sits in the menu bar and needs no extra driver. Needs macOS 14.2 or later. It is a download of its own: https://adversarial-machines.github.io/plugins/#sample-capture
+Press a shortcut and it records whatever your Mac is playing. Press again and it is a WAV in a folder, ready to drop into a track. It sits in the menu bar and needs no extra driver. Needs macOS 14.2 or later. Install it in the app, or download it by itself: https://adversarial-machines.github.io/plugins/#sample-capture
 
-1. Open the download, drag Sample Capture onto Applications, and open it from there. It has no window: look for the small circle in the menu bar.
+1. Click Install in the Adversarial Machines app, then Open. If you downloaded it by itself, drag it onto Applications and open it from there. It has no window: look for the small circle in the menu bar.
 2. Click Allow when your Mac asks about recording system audio. It asks once.
 3. Press Control, Option, Command and R to start, and again to stop. The circle is red and counts the time while it records.
 4. Find your recordings in Music, in the Sample Capture folder. They are 24-bit stereo WAVs.

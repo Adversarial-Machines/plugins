@@ -1,11 +1,11 @@
 {
  "format": 1,
  "app": {
-  "version": "1.2",
-  "file": "https://github.com/Adversarial-Machines/plugins/releases/download/v1/Adversarial-Machines-1.2.dmg",
+  "version": "1.3",
+  "file": "https://github.com/Adversarial-Machines/plugins/releases/download/v1/Adversarial-Machines-1.3.dmg",
   "page": "https://adversarial-machines.github.io/plugins/",
-  "size": 654886,
-  "sha256": "ccb79084c93fe58f1c82905cf80f18731fb73a111f8480c52bff039fbc91086b"
+  "size": 706411,
+  "sha256": "b84ae4ac3c887c324b81d3cf0f8ec05bbd9c0a1b2b771122fa31e8d88ab81d0c"
  },
  "tools": [
   {
@@ -170,6 +170,13 @@
    "needs": "macOS 14.2 or later",
    "about": "Records whatever your Mac is playing",
    "what": "Press a shortcut and it records whatever your Mac is playing. Press again and it is a WAV in a folder, ready to drop into a track. It sits in the menu bar and needs no extra driver.",
+   "bundle": "com.adversarialmachines.samplecapture",
+   "macos": "14.2",
+   "row": "sample-capture.jpg",
+   "back": "#0b0b0c",
+   "ink": "#f1efec",
+   "accent": "#f4362f",
+   "use": "Catching something you played but did not record, or a sound from a session or a video, and dropping it straight into a track.",
    "size": 523025,
    "sha256": "0a44bece49ff638d28d22030af2635fce28a0df5f495d4c2be4f4a2837decefe",
    "file": "https://github.com/Adversarial-Machines/plugins/releases/download/v1/Sample-Capture-1.0.dmg"
