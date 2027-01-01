@@ -1,9 +1,9 @@
 # Adversarial Machines
 
-Synths and drum machines for Logic Pro (Audio Unit) and Ableton Live (VST3), on macOS 11 or later. One app installs the ones you pick and keeps them up to date.
+Synths and drum machines for Logic Pro (Audio Unit) and Ableton Live (VST3), on macOS 11 or later. Try them all in your browser, on a computer or a phone. To use them in your own music, download the installer hub for your Mac: it installs the ones you pick, and updates and new tools show up there.
 
-- **Play in your browser: https://adversarial-machines.github.io/plugins/play/**
-- **Download: https://adversarial-machines.github.io/plugins/**
+- **Play in your browser or on your phone: https://adversarial-machines.github.io/plugins/play/**
+- **Download the installer hub for Mac: https://adversarial-machines.github.io/plugins/**
 - **How to use each one: https://adversarial-machines.github.io/plugins/guide/**
 
 ## Install
@@ -44,7 +44,7 @@ A synth for techno kicks, drums and basslines. Kicks stay solid and usable, whil
 
 ## Mother
 
-A drum machine built around the kick, with a 909 and an 808 as two separate machines. Every sound is synthesized, and you can add one sample of your own to each drum.
+A drum machine built around the kick, with a 909 and an 808 as two separate machines. Every sound is synthesized, the kick can be tuned to your track, and you can add one sample of your own to each drum.
 
 ![Mother, explained](explainers/mother.jpg)
 
