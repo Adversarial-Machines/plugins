@@ -1,207 +1,207 @@
 # Adversarial Machines
 
-Synths and drum machines for Logic Pro (Audio Unit) and Ableton Live (VST3), on macOS 11 or later. Try them all in your browser, on a computer or a phone. To use them in your own music, download the installer hub for your Mac: it installs the ones you pick, and updates and new tools show up there.
+Synths and drum machines for Logic Pro (Audio Unit) and Ableton Live (VST3), on macOS 11 or later. Try every instrument in your browser, on desktop or mobile. Download the installer hub to run them in your DAW and get updates and new tools.
 
-- **Play in your browser or on your phone: https://adversarial-machines.github.io/plugins/play/**
-- **Download the installer hub for Mac: https://adversarial-machines.github.io/plugins/**
-- **How to use each one: https://adversarial-machines.github.io/plugins/guide/**
+- **Try in your browser: https://adversarial-machines.github.io/plugins/play/**
+- **Download the installer hub: https://adversarial-machines.github.io/plugins/**
+- **Guide: https://adversarial-machines.github.io/plugins/guide/**
 
 ## Install
 
-1. Open the download, drag Adversarial Machines onto Applications, and open it from there.
-2. If your Mac blocks it, click Done, open System Settings, Privacy & Security, scroll down to Security and click Open Anyway. Only do this if you trust where you got it.
-3. Click Install next to a plugin, or Install all.
-4. In Logic Pro, look on a software instrument track under AU Instruments, Adversarial Machines. In Ableton Live, turn on Use VST3 Plug-In System Folders in Settings, Plug-Ins, and click Rescan.
+1. Open the download, drag Adversarial Machines to Applications, and open it from there.
+2. If macOS shows a security warning, click Done, then open System Settings, Privacy & Security, and click Open Anyway. Only continue if you trust the source.
+3. Click Install next to any instrument, or Install all.
+4. Logic Pro: open AU Instruments, Adversarial Machines on a software instrument track. Ableton Live: in Settings, Plug-Ins, turn on Use VST3 Plug-In System Folders and click Rescan.
 
-Open the app now and then. When a plugin or the app itself has an update, a button for it appears there. Sounds you saved are kept.
+Updates and new tools appear in the hub. Your saved sounds are kept.
 
-## Use any of them
+## The basics
 
-- **Hear something first.** In your browser, press Play. In your DAW, put the plugin on a software instrument track and press play there; its own loop starts, in time with your track. The arrows beside the sound's name go through the sounds, and a click on the name opens the whole list.
-- **Play it yourself.** Click Sequencer, near the Play button, to switch the built-in loop off. In your DAW it is then silent until notes reach it: from your keyboard, a MIDI region, or another sequencer sending MIDI to that track. Any MIDI channel works, and softer notes sound softer.
-- **Drag the notes out.** In your DAW, drag the Drag MIDI strip under the plugin's window onto a track. You get the notes of its own loop as a MIDI region to edit or to play with any other instrument. RPBM has no strip.
-- **Keep it dry.** Click Effects, beside Play, to hear the plain sound without echoes and reverb. Click again to bring them back. Nothing you set is lost.
-- **Shape the whole sound.** The filter row near the top works on everything you hear. Choose Off, Low pass, Band pass, High pass or Reject, then turn Cutoff and Resonance. Low pass darkens the sound, High pass thins it out, Band pass keeps a slice of it, and Reject cuts a gap in it.
-- **Make it move.** The LFO row, under the filter, moves one control for you, in time with the song. Pick a shape, how fast it goes and how far, then choose what it moves under Moves. Random jumps to a new place each time, and Smooth random glides from one to the next. The small dice rolls the row for you. Mother is the one without it.
-- **Lock the sequencer.** Click Lock, between Sequencer and Effects, to keep the sequencer exactly as it is, on or off, with its notes. Then go through other sounds or roll the dice, and your sequence keeps playing. Click it again to open it.
-- **Roll the dice.** The solid dice at the top makes a new sound. The dashed one with a wave keeps the sound you have and changes it a little. The small dice on a section changes only that section. Undo brings back what you had.
-- **Compare and save.** A and B hold two versions of a sound, so you can switch between them. Save keeps your own sound; it shows up under Yours in the list, in every project. Your DAW also saves the plugin with the song. The browser versions keep your sounds in that browser only.
-- **Knobs.** Drag up or down. Double-click puts a knob back. Click a knob and type a number to set it exactly. Dimmed controls have nothing to work on right now; point at one and it says what it needs.
+- **Start.** Press Play in the browser. In your DAW, load the plugin on a software instrument track and press play: its sequence runs in time with your project. Use the arrows to step through sounds, or click the sound name for the full list.
+- **Play your own notes.** Click Sequencer to turn the built-in sequence off, then play from a keyboard, a MIDI region or an external sequencer. All MIDI channels work, and the sound responds to velocity.
+- **Export MIDI.** Drag the Drag MIDI strip below the plugin window onto a track to export the current loop. Available in every plugin except RPBM.
+- **Effects.** Click Effects to hear the sound dry. Click again to bring the effects back.
+- **Filter.** Choose Low pass, Band pass, High pass or Reject, then set Cutoff and Resonance. The filter shapes the whole sound.
+- **LFO.** Modulate one control in time with your project. Choose a shape, rate and amount, then pick the target under Moves. Available in every instrument except Mother.
+- **Lock.** Keeps the sequence fixed while you change sounds or roll the dice.
+- **Dice.** The solid dice creates a new sound. The dashed dice varies the current one. Each section also has its own dice, and Undo takes you back.
+- **Compare and save.** Switch between two versions with A and B. Save stores your sound under Yours. Your DAW also saves every setting with the project. Browser sounds stay in that browser.
+- **Knobs.** Drag up or down to adjust, double-click to reset, or click to type a value. Dimmed controls are inactive; hover to see what they need.
 
 ## Sire
 
-A synth for techno kicks, drums and basslines. Kicks stay solid and usable, while drums and basses go from short and tight to long, ringing and wild.
+A percussion synth built for techno. Design solid kicks, metallic drums and growling basslines, from tight and dry to long and feral.
 
 ![Sire, explained](explainers/sire.jpg)
 
-1. Pick Kick, Drum or Bass at the top left, then one of the models under the picture.
-2. On drums and basses, move Tight to Ring out. On the left each hit is short. On the right it keeps sounding, and new hits add to it.
-3. Feral tears the sound up, React makes hard hits and busy bars change it more, and Evolve lets the tone wander while it rings.
-4. Move Plain to Wild to push the whole sound. In the middle it is as the knobs are set.
-5. The step rows at the bottom are the pattern. Click steps in Hits, and use rows A, B and C to move a knob on each step. Try a row on Ring, so some hits stay short and others ring.
-6. From your own notes, kicks keep their tuning and basses follow the note you play. It plays one note at a time.
+1. Choose Kick, Drum or Bass, then a model below the display.
+2. Set the length with Tight to Ring out: short hits on the left, long ringing tones on the right.
+3. Add Feral to tear the sound up, React for dynamics that follow your playing, and Evolve for movement as the sound rings.
+4. Push the whole sound with Plain to Wild. The center plays your settings as they are.
+5. Program the pattern in Hits, and use rows A, B and C to modulate any knob per step.
+6. Sire is monophonic. Kicks keep their tuning, and basses follow your notes.
 
-**Good for:** Punchy or rumbling kicks, metallic percussion that changes as it rings, and long, growling basslines for deep, hypnotic or hard techno.
+**Best for:** Punchy and rumbling kicks, evolving percussion, and driving basslines for deep, hypnotic and hard techno.
 
-**Sequencer and MIDI:** Make kick, drum and bass patterns in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Sequence kicks, drums and basslines, then drag the MIDI into your DAW. Or play Sire from a keyboard or any external sequencer.
 
-**Inspired by:** A mix of ideas from Eurorack drum voices: the Ohm Force BOHM, Noise Engineering Basimilus Iteritas Alter, Jomox ModBase 09 and Hexinverter Mutant Bassdrum.
+**Inspired by:** Ohm Force BOHM, Noise Engineering Basimilus Iteritas Alter, Jomox ModBase 09 and Hexinverter Mutant Bassdrum.
 
-[Play Sire in your browser](https://adversarial-machines.github.io/plugins/play/sire/)
+[Try Sire](https://adversarial-machines.github.io/plugins/play/sire/)
 
 ## Mother
 
-A drum machine built around the kick, with a 909 and an 808 as two separate machines. Every sound is synthesized, the kick can be tuned to your track, and you can add one sample of your own to each drum.
+Two complete drum machines, a 909 and an 808, fully synthesized. Tune the kick to your track, draw its pitch curve, and layer your own samples.
 
 ![Mother, explained](explainers/mother.jpg)
 
-1. Choose 909 or 808 at the top left. Each keeps its own settings.
-2. Click a drum's name to work on it. Kick comes first, because the rest is built around it.
-3. For the kick, drag the dots on the curve, then pick a Key so it sits in tune with your track.
-4. Click the steps at the bottom to write a groove for the drum you chose. Full groove plays them all together.
-5. Layer adds one sample of your own to a drum. It is saved with your song.
-6. From your own notes: C1 kick, D1 snare, D#1 clap, C#1 rim, F1, A1 and C2 toms, F#1 closed hat, A#1 open hat, C#2 crash, D#2 ride.
+1. Choose 909 or 808. Each keeps its own settings.
+2. Select a drum by name to edit it.
+3. Shape the kick by dragging the points on its pitch curve, then set Key to match your track.
+4. Program each drum with the steps, or use Full groove to play them together.
+5. Add a sample to any drum with Layer. It is saved with your project.
+6. MIDI notes: C1 kick, D1 snare, D#1 clap, C#1 rim, F1, A1 and C2 toms, F#1 closed hat, A#1 open hat, C#2 crash, D#2 ride.
 
-**Good for:** House and techno drums that sit under a bassline without a fight. Start with the kick, then roll the dice on each drum for a new sound or a new groove.
+**Best for:** House and techno drums with a kick that sits cleanly under the bass.
 
-**Sequencer and MIDI:** Make beats in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Program beats, then drag the MIDI into your DAW. Or play Mother from a keyboard or any external sequencer.
 
-**Inspired by:** The Roland TR-909 and TR-808, with tuned kicks, a pitch curve you draw yourself and room for your own samples.
+**Inspired by:** Roland TR-909 and TR-808, expanded with drawable pitch curves, kick tuning and sample layers.
 
-[Play Mother in your browser](https://adversarial-machines.github.io/plugins/play/mother/)
+[Try Mother](https://adversarial-machines.github.io/plugins/play/mother/)
 
 ## RPBM
 
-A synth that sounds like things being plucked, struck and bowed, then breaks them into grains. It writes its own patterns, or follows the notes you hold.
+Plucked, struck and bowed sounds, broken into grains. RPBM generates its own evolving patterns or follows the notes you hold.
 
 ![RPBM, explained](explainers/rpbm.jpg)
 
-1. Choose Melodic or Dissonant at the top left, then a sound.
-2. For sounds that play by themselves, look under Harmonic Sequences in the sound list. Turn sequencer on, over the notes, starts any sound that is quiet. Hold a key to move the sequence to that note.
-3. Source is what gets struck and Resonator is what it is made of. Grains breaks the sound into pieces, and Random moves it around.
-4. Under Motif, drag the dots to change the pattern. Turn up Variation and some notes change each time it comes round. Under Steps, Random does the same for the sound.
-5. Keys plays exactly your notes, Arp runs through them, and Evolve makes up a line around them.
-6. Move Plain to Wild for how far the sound strays.
+1. Choose Melodic or Dissonant, then a sound.
+2. For self-playing sounds, open Harmonic Sequences. Hold a key to transpose the sequence. If a sound is silent, click Turn sequencer on.
+3. Build the tone with Source and Resonator, break it up with Grains, and add movement with Random.
+4. Edit the pattern by dragging the dots in Motif. Variation changes some notes on each pass. In Steps, Random does the same for the sound.
+5. Choose how it plays: Keys for your exact notes, Arp for arpeggios, Evolve for generated lines.
+6. Set how far the sound strays with Plain to Wild.
 
-**Good for:** Arpeggios, bells, plucked leads, soft pads and basses on the Melodic side. Clanging metal, drones and broken riffs on the Dissonant side.
+**Best for:** Arpeggios, bells, plucks and pads in Melodic mode. Clanging metal, drones and broken riffs in Dissonant mode.
 
-**Sequencer and MIDI:** Its own sequencer plays along inside your DAW. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Run the built-in sequencer in time with your DAW, or play RPBM from a keyboard or any external sequencer.
 
-**Inspired by:** Plaits, Rings, Beads and Marbles by Mutable Instruments, brought together in one instrument. Those modules are open source, free for anyone to build on. RPBM starts from that public code, by Emilie Gillet, and adds its own sounds, patterns and controls.
+**Inspired by:** Mutable Instruments Plaits, Rings, Beads and Marbles. Built on their open-source code by Emilie Gillet, with its own sequencing, sound design and controls.
 
-[Play RPBM in your browser](https://adversarial-machines.github.io/plugins/play/rpbm/)
+[Try RPBM](https://adversarial-machines.github.io/plugins/play/rpbm/)
 
 ## TreeBeard
 
-Two tuned comb filters, one low and one high, struck like metal or wood. Each pass through a comb damages the sound a little more, so notes twist while they ring.
+Two tuned comb filters, struck like metal or wood. Each pass through the loop mutates the sound, so every note twists as it rings.
 
 ![TreeBeard, explained](explainers/treebeard.jpg)
 
-1. The two long sliders do most of the work: Bright to Deep goes from hats to heavy bass, and Tuned to No key goes from melody to pure tension.
-2. Low is the bass comb and High is the one above it. Turn Feed up to make one ring longer.
-3. Click the bars under Low hits and High hits to change the rhythm.
-4. Warp, Flurry and Glitch in Movement each have a small loop at the bottom that says when they happen.
-5. From your own notes, the lowest note of a chord goes to the low comb and the highest to the high one.
+1. Start with the two main sliders: Bright to Deep sets the range, Tuned to No key sets the harmony.
+2. Low is the bass comb, High sits above it. Raise Feed for a longer ring.
+3. Set the rhythm in Low hits and High hits.
+4. Add Warp, Flurry and Glitch in Movement. Each has its own trigger loop below.
+5. When you play chords, the lowest note drives the low comb and the highest drives the high comb.
 
-**Good for:** Dark, heavy basses, gongs, metallic hits and drones. One slider goes from in tune to no key at all, so it can carry a melody or pure tension.
+**Best for:** Heavy bass, gongs, metallic percussion and drones, from perfectly tuned to fully atonal.
 
-**Sequencer and MIDI:** Make patterns in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Sequence both combs, then drag the MIDI into your DAW. Or play TreeBeard from a keyboard or any external sequencer.
 
-**Inspired by:** The tuned comb filters of the Isobar Serratus, with a sequencer, movement and flurries of its own.
+**Inspired by:** The comb filtering of the Isobar Serratus, expanded with sequencing, movement and note flurries.
 
-[Play TreeBeard in your browser](https://adversarial-machines.github.io/plugins/play/treebeard/)
+[Try TreeBeard](https://adversarial-machines.github.io/plugins/play/treebeard/)
 
 ## Sycophant
 
-A synth that plays melodies by shifting frequencies instead of pitch, which gives hollow, torn and glassy tones. Short flurries of notes scatter around your line.
+A melodic synth that shifts frequency instead of pitch. The result is hollow, torn and glassy, yet still in key.
 
 ![Sycophant, explained](explainers/sycophant.jpg)
 
-1. Move Plain to Wild to set how often flurries of notes break out. Throw a flurry sends one off right away.
-2. The Motif at the bottom left is the melody. Click the top half of a note to raise it and the bottom half to lower it.
-3. High hits says when a note is struck. It plays the next note of the motif each time.
-4. In Low and High, start with Ring, Shift and Time. They take the tone from a clean ping to a torn one.
-5. From your own notes, notes below C2 play the bass and the rest play the main line. Set Key and Scale to match your track, because the flurries follow them.
+1. Set the density of note flurries with Plain to Wild. Throw a flurry triggers one instantly.
+2. Edit the melody in Motif: click the top half of a note to raise it, the bottom half to lower it.
+3. Set the rhythm in High hits. Each hit plays the next note of the motif.
+4. Shape the tone in Low and High with Ring, Shift and Time.
+5. Notes below C2 play the bass, and the rest play the lead. Set Key and Scale to match your track.
 
-**Good for:** Strange but tuneful leads, warm bass and answering phrases, nervous percussion, and lines that slide from clean to broken.
+**Best for:** Unusual leads, warm bass, nervous percussion, and lines that move from clean to broken.
 
-**Sequencer and MIDI:** Make melodies in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Write melodies, then drag the MIDI into your DAW. Or play Sycophant from a keyboard or any external sequencer.
 
-**Inspired by:** The frequency shifting of the Joranalogue x Hainbach Collide 4, turned into something that plays in key, with its own scales, chords and melodies.
+**Inspired by:** Joranalogue x Hainbach Collide 4, reimagined as a melodic synth with scales, chords and a sequencer.
 
-[Play Sycophant in your browser](https://adversarial-machines.github.io/plugins/play/sycophant/)
+[Try Sycophant](https://adversarial-machines.github.io/plugins/play/sycophant/)
 
 ## WarpChord
 
-A chord machine for dub techno, with everything the style needs in one window: a row of chords, two filters that open and close in time, a second delay and a tape echo.
+A complete dub techno chord machine: chord sequencer, two rhythmic filters, a second delay and a tape echo in one window.
 
 ![WarpChord, explained](explainers/warpchord.jpg)
 
-1. Press a step in the row to add a chord, and pick which one right there. Drag its edge to hold it longer. Mood writes a whole new row in your Key.
-2. Mutate moves two filters, one in each ear. Every chord opens them, and the movement repeats like an echo. Turn up Open to hear it, and Gate to make a held chord pulse.
-3. Turn up Slow hits and some chords swell in slowly while the others stay sharp. The picture shows which ones, and the dice picks others.
-4. Drag the three dots in the picture: High-pass thins the chord, Low-pass darkens it, Reject cuts a gap in the middle.
-5. Throw to echo sends the chord you hear into the tape echo while the loop steps back for a bar.
-6. The small buttons F, G, A♭ and so on play a chord by hand. Switch the Sequencer off to play it from your own track.
+1. Click a step to add a chord, and drag its edge to extend it. Mood writes a new progression in your key.
+2. Use Mutate for two rhythmic filters, left and right, triggered by every chord. Open sets the depth, and Gate turns held chords into pulses.
+3. Raise Slow hits to let some chords swell in.
+4. Drag the three filter points: High-pass thins, Low-pass darkens, Reject cuts a notch.
+5. Hit Throw to echo to send the current chord into the tape echo.
+6. Play single chords with the note buttons, or turn Sequencer off and play from your DAW.
 
-**Good for:** Deep minor chords that drift, pulse and echo for minutes, written for you in the key of your track.
+**Best for:** Deep minor chords that drift, pulse and echo, written in the key of your track.
 
-**Sequencer and MIDI:** Write a row of chords in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Write chord progressions, then drag the MIDI into your DAW. Or play WarpChord from a keyboard or any external sequencer.
 
-**Inspired by:** Dub studio gear, combined into one chord instrument: the twin filters of the Mutronics Mutator, the chorus of the Roland Juno, string machines like the Solina, and the Roland RE-201 tape echo.
+**Inspired by:** Mutronics Mutator, Roland Juno chorus, ARP Solina and Roland RE-201 Space Echo.
 
-[Play WarpChord in your browser](https://adversarial-machines.github.io/plugins/play/warpchord/)
+[Try WarpChord](https://adversarial-machines.github.io/plugins/play/warpchord/)
 
 ## STEW
 
-An instrument for drones, textures and pads. It touches, bows or blows on virtual metal, glass, wood and stone, records that, and replays it as long overlapping grains.
+Virtual metal, glass, wood and stone, bowed, blown or struck, then stretched into long overlapping grains.
 
 ![STEW, explained](explainers/stew.jpg)
 
-1. Move Deep to High first. It fades between low, middle and high layers of the same sound.
-2. Touch is what the hand does, and Object is what it touches. Everything you hear is a recording of the two.
-3. In Grains, long Length and full Overlap give a smooth pad. Short and low give loose texture.
-4. Harmonies and Effects start at zero in many sounds. Turn up one knob at a time.
-5. Drag in the picture: up and down moves the fader, sideways reaches further back in the last ten seconds.
-6. It grows slowly by nature, so give a new note a few seconds. The pitch only changes when you change the note.
+1. Start with Deep to High. It blends the low, middle and high layers.
+2. Choose how the material is played in Touch, and what it is made of in Object.
+3. In Grains, use long Length and full Overlap for smooth pads, and low settings for loose texture.
+4. Bring in Harmonies and Effects one knob at a time.
+5. Drag in the display: up and down moves the fader, sideways reaches back through the last ten seconds.
+6. Notes build slowly. Hold them for a few seconds.
 
-**Good for:** Low rumbling beds, air and shimmer over a breakdown, and slow pads with a physical feel. The long slider goes from Deep to High, and nothing in it bends the pitch.
+**Best for:** Low rumbles, airy shimmer, and slow pads with a physical feel.
 
-**Sequencer and MIDI:** Line up long held notes in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Sequence long held notes, then drag the MIDI into your DAW. Or play STEW from a keyboard or any external sequencer.
 
-**Inspired by:** Elements, Clouds, Rings, Tides and Streams by Mutable Instruments, combined for long sounds. Those modules are open source, free for anyone to build on. STEW starts from that public code, by Emilie Gillet, and adds its own layers, effects and controls.
+**Inspired by:** Mutable Instruments Elements, Clouds, Rings, Tides and Streams. Built on their open-source code by Emilie Gillet, with its own layers, effects and controls.
 
-[Play STEW in your browser](https://adversarial-machines.github.io/plugins/play/stew/)
+[Try STEW](https://adversarial-machines.github.io/plugins/play/stew/)
 
 ## CHAV
 
-A synth for dark bass music: heavy subs, slow wobbles, warped noises in the background and dub pads soaked in echo. Eight big knobs shape the sound, and five faders bend any sound further.
+Heavy subs, slow wobbles, warped noise and dub pads soaked in echo. Eight macro knobs shape the sound, and five faders push it further.
 
 ![CHAV, explained](explainers/chav.jpg)
 
-1. Start with the eight big knobs. Pressure is the sub, Wobble moves the filter in time, and Distance sets the sound back in echo and room.
-2. The five faders below them work on every sound and stay where you put them while you try others. Atonal pulls the notes off their pitch, and Distortion turned down to None takes the grit away. Double-click a fader to put it back.
-3. Pick a sound from Warp FX and send it single notes. Each one sets off a flurry, a ripple or a crack behind your track.
-4. Dust, beside Effects, is the crackle and hiss. Click it to switch it off for every sound.
-5. Wobble rate per step, under the notes, gives each step its own wobble speed.
-6. Drag in the picture: right opens the filter, up adds wobble. The piece of steel swells with the lows, and every hit knocks slabs of it sideways.
+1. Start with the eight macro knobs. Pressure sets the sub, Wobble the filter movement, Distance the echo and space.
+2. Use the five faders to push any sound further. They stay in place as you change sounds. Double-click to reset.
+3. Trigger Warp FX sounds with single notes for flurries, ripples and cracks.
+4. Toggle the vinyl crackle and hiss with Dust.
+5. Set a different wobble speed for each step in Wobble rate per step.
+6. Drag in the display: right opens the filter, up adds wobble.
 
-**Good for:** Early dubstep, future garage, jungle and dark ambient. Deep wobbling basslines, stabs that echo away, and flurries and cracks behind a beat.
+**Best for:** Early dubstep, future garage, jungle and dark ambient.
 
-**Sequencer and MIDI:** Make basslines in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+**Sequencer and MIDI:** Sequence basslines, then drag the MIDI into your DAW. Or play CHAV from a keyboard or any external sequencer.
 
-**Inspired by:** A mix of studio favorites: the synths Malström and Massive, the double filter of Belgrad, the Sherman Filterbank, early Akai samplers and dub tape echoes.
+**Inspired by:** Malström, Massive, Belgrad, the Sherman Filterbank, early Akai samplers and dub tape echo.
 
-[Play CHAV in your browser](https://adversarial-machines.github.io/plugins/play/chav/)
+[Try CHAV](https://adversarial-machines.github.io/plugins/play/chav/)
 
 ## Sample Capture
 
-Press a shortcut and it records whatever your Mac is playing. Press again and it is a WAV in a folder, ready to drop into a track. It sits in the menu bar and needs no extra driver. Needs macOS 14.2 or later. Install it in the app, or download it by itself: https://adversarial-machines.github.io/plugins/#sample-capture
+Record any audio playing on your Mac. One shortcut starts and stops, and the take is saved as a 24-bit WAV, ready to drop into a track. It runs in the menu bar, with no extra drivers. Requires macOS 14.2 or later. Install it in the app, or download it by itself: https://adversarial-machines.github.io/plugins/#sample-capture
 
-1. Click Install in the Adversarial Machines app, then Open. If you downloaded it by itself, drag it onto Applications and open it from there. It has no window: look for the small circle in the menu bar.
-2. Click Allow when your Mac asks about recording system audio. It asks once.
-3. Press Control, Option, Command and R to start, and again to stop. The circle is red and counts the time while it records.
-4. Find your recordings in Music, in the Sample Capture folder. They are 24-bit stereo WAVs.
-5. Click the circle to change the folder or the shortcut, show the latest recording, or open it at login.
+1. In the Adversarial Machines hub, click Install, then Open. If you downloaded it separately, drag it to Applications first. Look for the circle in the menu bar.
+2. Click Allow when macOS asks for permission to record system audio. This happens once.
+3. Press Control + Option + Command + R to start recording, and again to stop. The circle turns red and shows the time.
+4. Find your recordings in Music > Sample Capture.
+5. Click the circle to change the folder or shortcut, show the latest recording, or open at login.
 
-If something plays on outputs 1 and 2, a session that only uses outputs 3 and 4 is not recorded. Some apps that play protected films or music can’t be recorded.
+Audio on outputs 1 and 2 takes priority: a session that only uses outputs 3 and 4 is not recorded while 1 and 2 are playing. Some apps with protected films or music can’t be recorded.
