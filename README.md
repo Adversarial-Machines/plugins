@@ -19,6 +19,7 @@ Open the app now and then. When a plugin or the app itself has an update, a butt
 
 - **Hear something first.** In your browser, press Play. In your DAW, put the plugin on a software instrument track and press play there; its own loop starts, in time with your track. The arrows beside the sound's name go through the sounds, and a click on the name opens the whole list.
 - **Play it yourself.** Click Sequencer, near the Play button, to switch the built-in loop off. In your DAW it is then silent until notes reach it: from your keyboard, a MIDI region, or another sequencer sending MIDI to that track. Any MIDI channel works, and softer notes sound softer.
+- **Drag the notes out.** In your DAW, drag the Drag MIDI strip under the plugin's window onto a track. You get the notes of its own loop as a MIDI region to edit or to play with any other instrument. RPBM has no strip.
 - **Keep it dry.** Click Effects, beside Play, to hear the plain sound without echoes and reverb. Click again to bring them back. Nothing you set is lost.
 - **Shape the whole sound.** The filter row near the top works on everything you hear. Choose Off, Low pass, Band pass, High pass or Reject, then turn Cutoff and Resonance. Low pass darkens the sound, High pass thins it out, Band pass keeps a slice of it, and Reject cuts a gap in it.
 - **Make it move.** The LFO row, under the filter, moves one control for you, in time with the song. Pick a shape, how fast it goes and how far, then choose what it moves under Moves. Random jumps to a new place each time, and Smooth random glides from one to the next. The small dice rolls the row for you. Mother is the one without it.
@@ -40,7 +41,13 @@ A synth for techno kicks, drums and basslines. Kicks stay solid and usable, whil
 5. The step rows at the bottom are the pattern. Click steps in Hits, and use rows A, B and C to move a knob on each step. Try a row on Ring, so some hits stay short and others ring.
 6. From your own notes, kicks keep their tuning and basses follow the note you play. It plays one note at a time.
 
-**Good for:** Punchy or rumbling kicks, metallic percussion that changes as it rings, and long, growling basslines for deep, hypnotic or hard techno. [Play Sire in your browser](https://adversarial-machines.github.io/plugins/play/sire/)
+**Good for:** Punchy or rumbling kicks, metallic percussion that changes as it rings, and long, growling basslines for deep, hypnotic or hard techno.
+
+**Sequencer and MIDI:** Make kick, drum and bass patterns in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** A mix of ideas from Eurorack drum voices: the Ohm Force BOHM, Noise Engineering Basimilus Iteritas Alter, Jomox ModBase 09 and Hexinverter Mutant Bassdrum.
+
+[Play Sire in your browser](https://adversarial-machines.github.io/plugins/play/sire/)
 
 ## Mother
 
@@ -55,7 +62,13 @@ A drum machine built around the kick, with a 909 and an 808 as two separate mach
 5. Layer adds one sample of your own to a drum. It is saved with your song.
 6. From your own notes: C1 kick, D1 snare, D#1 clap, C#1 rim, F1, A1 and C2 toms, F#1 closed hat, A#1 open hat, C#2 crash, D#2 ride.
 
-**Good for:** House and techno drums that sit under a bassline without a fight. Start with the kick, then roll the dice on each drum for a new sound or a new groove. [Play Mother in your browser](https://adversarial-machines.github.io/plugins/play/mother/)
+**Good for:** House and techno drums that sit under a bassline without a fight. Start with the kick, then roll the dice on each drum for a new sound or a new groove.
+
+**Sequencer and MIDI:** Make beats in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** The Roland TR-909 and TR-808, with tuned kicks, a pitch curve you draw yourself and room for your own samples.
+
+[Play Mother in your browser](https://adversarial-machines.github.io/plugins/play/mother/)
 
 ## RPBM
 
@@ -70,7 +83,13 @@ A synth that sounds like things being plucked, struck and bowed, then breaks the
 5. Keys plays exactly your notes, Arp runs through them, and Evolve makes up a line around them.
 6. Move Plain to Wild for how far the sound strays.
 
-**Good for:** Arpeggios, bells, plucked leads, soft pads and basses on the Melodic side. Clanging metal, drones and broken riffs on the Dissonant side. [Play RPBM in your browser](https://adversarial-machines.github.io/plugins/play/rpbm/)
+**Good for:** Arpeggios, bells, plucked leads, soft pads and basses on the Melodic side. Clanging metal, drones and broken riffs on the Dissonant side.
+
+**Sequencer and MIDI:** Its own sequencer plays along inside your DAW. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** Plaits, Rings, Beads and Marbles by Mutable Instruments, brought together in one instrument. Those modules are open source, free for anyone to build on. RPBM starts from that public code, by Emilie Gillet, and adds its own sounds, patterns and controls.
+
+[Play RPBM in your browser](https://adversarial-machines.github.io/plugins/play/rpbm/)
 
 ## TreeBeard
 
@@ -84,7 +103,13 @@ Two tuned comb filters, one low and one high, struck like metal or wood. Each pa
 4. Warp, Flurry and Glitch in Movement each have a small loop at the bottom that says when they happen.
 5. From your own notes, the lowest note of a chord goes to the low comb and the highest to the high one.
 
-**Good for:** Dark, heavy basses, gongs, metallic hits and drones. One slider goes from in tune to no key at all, so it can carry a melody or pure tension. [Play TreeBeard in your browser](https://adversarial-machines.github.io/plugins/play/treebeard/)
+**Good for:** Dark, heavy basses, gongs, metallic hits and drones. One slider goes from in tune to no key at all, so it can carry a melody or pure tension.
+
+**Sequencer and MIDI:** Make patterns in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** The tuned comb filters of the Isobar Serratus, with a sequencer, movement and flurries of its own.
+
+[Play TreeBeard in your browser](https://adversarial-machines.github.io/plugins/play/treebeard/)
 
 ## Sycophant
 
@@ -98,7 +123,13 @@ A synth that plays melodies by shifting frequencies instead of pitch, which give
 4. In Low and High, start with Ring, Shift and Time. They take the tone from a clean ping to a torn one.
 5. From your own notes, notes below C2 play the bass and the rest play the main line. Set Key and Scale to match your track, because the flurries follow them.
 
-**Good for:** Strange but tuneful leads, warm bass and answering phrases, nervous percussion, and lines that slide from clean to broken. [Play Sycophant in your browser](https://adversarial-machines.github.io/plugins/play/sycophant/)
+**Good for:** Strange but tuneful leads, warm bass and answering phrases, nervous percussion, and lines that slide from clean to broken.
+
+**Sequencer and MIDI:** Make melodies in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** The frequency shifting of the Joranalogue x Hainbach Collide 4, turned into something that plays in key, with its own scales, chords and melodies.
+
+[Play Sycophant in your browser](https://adversarial-machines.github.io/plugins/play/sycophant/)
 
 ## WarpChord
 
@@ -113,7 +144,13 @@ A chord machine for dub techno, with everything the style needs in one window: a
 5. Throw to echo sends the chord you hear into the tape echo while the loop steps back for a bar.
 6. The small buttons F, G, A♭ and so on play a chord by hand. Switch the Sequencer off to play it from your own track.
 
-**Good for:** Deep minor chords that drift, pulse and echo for minutes. It can write the chords in your key, and you can drag them out as MIDI. [Play WarpChord in your browser](https://adversarial-machines.github.io/plugins/play/warpchord/)
+**Good for:** Deep minor chords that drift, pulse and echo for minutes, written for you in the key of your track.
+
+**Sequencer and MIDI:** Write a row of chords in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** Dub studio gear, combined into one chord instrument: the twin filters of the Mutronics Mutator, the chorus of the Roland Juno, string machines like the Solina, and the Roland RE-201 tape echo.
+
+[Play WarpChord in your browser](https://adversarial-machines.github.io/plugins/play/warpchord/)
 
 ## STEW
 
@@ -128,7 +165,13 @@ An instrument for drones, textures and pads. It touches, bows or blows on virtua
 5. Drag in the picture: up and down moves the fader, sideways reaches further back in the last ten seconds.
 6. It grows slowly by nature, so give a new note a few seconds. The pitch only changes when you change the note.
 
-**Good for:** Low rumbling beds, air and shimmer over a breakdown, and slow pads with a physical feel. The long slider goes from Deep to High, and nothing in it bends the pitch. [Play STEW in your browser](https://adversarial-machines.github.io/plugins/play/stew/)
+**Good for:** Low rumbling beds, air and shimmer over a breakdown, and slow pads with a physical feel. The long slider goes from Deep to High, and nothing in it bends the pitch.
+
+**Sequencer and MIDI:** Line up long held notes in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** Elements, Clouds, Rings, Tides and Streams by Mutable Instruments, combined for long sounds. Those modules are open source, free for anyone to build on. STEW starts from that public code, by Emilie Gillet, and adds its own layers, effects and controls.
+
+[Play STEW in your browser](https://adversarial-machines.github.io/plugins/play/stew/)
 
 ## CHAV
 
@@ -143,7 +186,13 @@ A synth for dark bass music: heavy subs, slow wobbles, warped noises in the back
 5. Wobble rate per step, under the notes, gives each step its own wobble speed.
 6. Drag in the picture: right opens the filter, up adds wobble. The piece of steel swells with the lows, and every hit knocks slabs of it sideways.
 
-**Good for:** Early dubstep, future garage, jungle and dark ambient. Deep wobbling basslines, stabs that echo away, and flurries and cracks behind a beat. [Play CHAV in your browser](https://adversarial-machines.github.io/plugins/play/chav/)
+**Good for:** Early dubstep, future garage, jungle and dark ambient. Deep wobbling basslines, stabs that echo away, and flurries and cracks behind a beat.
+
+**Sequencer and MIDI:** Make basslines in its own sequencer and drag them into your DAW as MIDI. Or switch it off and play from your DAW, a keyboard, or any other sequencer you like.
+
+**Inspired by:** A mix of studio favorites: the synths Malström and Massive, the double filter of Belgrad, the Sherman Filterbank, early Akai samplers and dub tape echoes.
+
+[Play CHAV in your browser](https://adversarial-machines.github.io/plugins/play/chav/)
 
 ## Sample Capture
 
